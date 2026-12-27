@@ -13,6 +13,7 @@ import Login from "./pages/Login";
 import Register from "./pages/Register";
 import ForgotPassword from "./pages/ForgotPassword";
 import ResetPassword from "./pages/ResetPassword";
+import Profile from "./pages/Profile";
 import Dashboard from "./pages/Dashboard";
 import Config from "./pages/Config";
 import MailLogs from "./pages/MailLogs";
@@ -37,6 +38,7 @@ const App = () => (
             <Route path="/forgot-password" element={<ForgotPassword />} />
             <Route path="/reset-password" element={<ResetPassword />} />
             <Route path="/dashboard" element={<Dashboard />} />
+            <Route path="/profile" element={<Profile />} />
             <Route path="/logs" element={<MailLogs />} />
             <Route path="*" element={<NotFound />} />
           </Routes>

@@ -1,7 +1,7 @@
 import { Link, useLocation, useNavigate } from "react-router-dom";
 import { useAppDispatch, useAppSelector } from "@/store/hooks";
 import { logout as logoutAction } from "@/store/authSlice";
-import { Mail, LayoutDashboard, ScrollText, LogOut, LogIn, UserPlus, Code2, Rocket } from "lucide-react";
+import { Mail, LayoutDashboard, ScrollText, LogOut, User, LogIn, UserPlus, Code2, Rocket } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 const Navbar = () => {
@@ -35,6 +35,7 @@ const Navbar = () => {
             {user ? (
               <>
                 <NavItem to="/dashboard" active={isActive("/dashboard")} icon={<LayoutDashboard className="w-4 h-4" />} label="Dashboard" />
+                <NavItem to="/profile" active={isActive("/profile")} icon={<User className="w-4 h-4" />} label="Profile" />
                 <NavItem to="/logs" active={isActive("/logs")} icon={<ScrollText className="w-4 h-4" />} label="Mail Logs" />
                 <NavItem to="/docs" active={isActive("/docs")} icon={<Code2 className="w-4 h-4" />} label="Docs" />
                 <button

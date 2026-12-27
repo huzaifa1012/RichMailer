@@ -186,7 +186,7 @@ const Dashboard = () => {
       return;
     }
     if (!configForm.pass) {
-      toast.error("App Password is required");
+      toast.error("Google App Password (SMTP) is required");
       return;
     }
     if (selectedProvider === "custom" && !configForm.host) {
@@ -526,12 +526,12 @@ const Dashboard = () => {
 
               <div className="space-y-2">
                 <Label htmlFor="sidebar-pass" className="text-xs">
-                  App Password *
+                  Google App Password (for Gmail SMTP) *
                 </Label>
                 <Input
                   id="sidebar-pass"
                   type="password"
-                  placeholder="••••••••"
+                  placeholder="16-character App Password"
                   value={configForm.pass}
                   onChange={(e) =>
                     setConfigForm({ ...configForm, pass: e.target.value })
@@ -539,6 +539,7 @@ const Dashboard = () => {
                   className="h-9 text-sm"
                   disabled={isLoading}
                 />
+                <p className="text-xs text-muted-foreground">From myaccount.google.com/apppasswords in the sending Gmail account. Not your normal Google password, not your RichMailer account password.</p>
               </div>
 
               <Button

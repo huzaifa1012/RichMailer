@@ -61,8 +61,9 @@ const Config = () => {
             <Input id="smtp-user" placeholder="your-email@example.com" value={form.user} onChange={(e) => setForm({ ...form, user: e.target.value })} className="h-11 font-mono text-sm" disabled={isLoading} />
           </div>
           <div className="space-y-2">
-            <Label htmlFor="smtp-password">App Password</Label>
-            <Input id="smtp-password" type="password" placeholder="••••••••" value={form.pass} onChange={(e) => setForm({ ...form, pass: e.target.value })} className="h-11" disabled={isLoading} />
+            <Label htmlFor="smtp-password">Google App Password (for Gmail SMTP) *</Label>
+            <Input id="smtp-password" type="password" placeholder="16-character App Password" value={form.pass} onChange={(e) => setForm({ ...form, pass: e.target.value })} className="h-11" disabled={isLoading} />
+            <p className="text-xs text-muted-foreground">From myaccount.google.com/apppasswords in the sending Gmail account. Not your normal Google account password, and not your RichMailer account password.</p>
           </div>
           <Button type="submit" className="h-11 font-semibold gap-2" disabled={isLoading}>
             <Save className="w-4 h-4" /> {isLoading ? "Saving..." : "Save Configuration"}
