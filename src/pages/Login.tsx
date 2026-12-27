@@ -85,6 +85,12 @@ const Login = () => {
               </div>
             )}
 
+            <div className="text-right">
+              <Link to="/forgot-password" className="text-sm text-primary font-medium hover:underline">
+                Forgot password?
+              </Link>
+            </div>
+
             <Button type="submit" className="w-full h-11 font-semibold text-sm gap-2" disabled={isLoading}>
               {isLoading ? "Signing in..." : "Sign In"} <ArrowRight className="w-4 h-4" />
             </Button>

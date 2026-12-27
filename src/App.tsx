@@ -11,6 +11,8 @@ import LandingPage from "./pages/LandingPage";
 import Docs from "./pages/Docs";
 import Login from "./pages/Login";
 import Register from "./pages/Register";
+import ForgotPassword from "./pages/ForgotPassword";
+import ResetPassword from "./pages/ResetPassword";
 import Dashboard from "./pages/Dashboard";
 import Config from "./pages/Config";
 import MailLogs from "./pages/MailLogs";
@@ -32,6 +34,8 @@ const App = () => (
             <Route path="/docs" element={<Docs />} />
             <Route path="/login" element={<Login />} />
             <Route path="/register" element={<Register />} />
+            <Route path="/forgot-password" element={<ForgotPassword />} />
+            <Route path="/reset-password" element={<ResetPassword />} />
             <Route path="/dashboard" element={<Dashboard />} />
             <Route path="/logs" element={<MailLogs />} />
             <Route path="*" element={<NotFound />} />
